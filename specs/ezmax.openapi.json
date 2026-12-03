@@ -2,7 +2,7 @@
     "openapi": "3.0.3",
     "info": {
         "title": "eZmax API Definition (Full)",
-        "version": "1.3.4",
+        "version": "1.3.5",
         "description": "This API expose all the functionnalities for the eZmax and eZsign applications.",
         "termsOfService": "https://www.ezmax.ca/TODO",
         "contact": {
@@ -5587,7 +5587,9 @@
                     "Inscription_BuyersContracts",
                     "Inscription_DocumentValidationBuyersContracts"
                 ],
-                "x-usertypeextra": [],
+                "x-usertypeextra": [
+                    "AgentBroker"
+                ],
                 "x-presentations": []
             },
             "parameters": [
@@ -31995,9 +31997,7 @@
                 "x-permissions": [
                     "Invoicing_Access"
                 ],
-                "x-usertypeextra": [
-                    "AgentBroker"
-                ],
+                "x-usertypeextra": [],
                 "x-systemconfigurationtype": [
                     "RealEstate",
                     "MultiCompanies"
@@ -32260,9 +32260,7 @@
                 "x-permissions": [
                     "Invoicing_Access"
                 ],
-                "x-usertypeextra": [
-                    "AgentBroker"
-                ],
+                "x-usertypeextra": [],
                 "x-systemconfigurationtype": [
                     "RealEstate",
                     "MultiCompanies"
@@ -32802,9 +32800,7 @@
                 "x-permissions": [
                     "Invoicing_Access"
                 ],
-                "x-usertypeextra": [
-                    "AgentBroker"
-                ],
+                "x-usertypeextra": [],
                 "x-systemconfigurationtype": [
                     "RealEstate",
                     "MultiCompanies"
@@ -52187,6 +52183,23 @@
                 ],
                 "type": "string",
                 "example": "Signer"
+            },
+            "Field-eGlaccountContainertype": {
+                "description": "Container type",
+                "enum": [
+                    "None",
+                    "Manual",
+                    "AutoDepartments",
+                    "AutoAgentsBrokers",
+                    "AutoCustomers",
+                    "AutoEmployees",
+                    "BankAccount",
+                    "Creditcard",
+                    "HST",
+                    "Tax"
+                ],
+                "type": "string",
+                "example": "None"
             },
             "Field-eInscriptionRemunerationinscriptorsellertype": {
                 "description": "The type of remuneration for inscriptor and seller of the Inscription",
@@ -90025,6 +90038,7 @@
                     "pkiGlaccountID",
                     "iGlaccountCode",
                     "sGlaccountDescriptionX",
+                    "eGlaccountContainertype",
                     "bGlaccountIsactive"
                 ],
                 "type": "object",
@@ -90037,6 +90051,9 @@
                     },
                     "sGlaccountDescriptionX": {
                         "$ref": "#/components/schemas/Field-sGlaccountDescriptionX"
+                    },
+                    "eGlaccountContainertype": {
+                        "$ref": "#/components/schemas/Field-eGlaccountContainertype"
                     },
                     "bGlaccountIsactive": {
                         "$ref": "#/components/schemas/Field-bGlaccountIsactive"

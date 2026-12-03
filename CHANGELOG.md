@@ -84,6 +84,10 @@ You may continue using the old routes or migrate fully to the new ones, but **do
 * PUT /3/object/ezsigntemplatesignature/{pkiEzsigntemplatesignatureID}
 
 ---
+### [1.3.5] - 2027-XX-XX
+
+#### Added
+- Property eGlaccountContainertype in glaccount-AutocompleteElement-Response
 
 ### [1.3.4] - 2026-11-27
 
