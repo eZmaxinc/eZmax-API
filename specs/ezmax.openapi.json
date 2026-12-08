@@ -47647,6 +47647,9 @@
                     },
                     "eEzsignfoldertypeDocumentmerge": {
                         "$ref": "#/components/schemas/Field-eEzsignfoldertypeDocumentmerge"
+                    },
+                    "eEzsignfoldertypeDisposal": {
+                        "$ref": "#/components/schemas/Field-eEzsignfoldertypeDisposal"
                     }
                 }
             },
@@ -73210,6 +73213,12 @@
                     "fkiUserID": {
                         "$ref": "#/components/schemas/Field-pkiUserID"
                     },
+                    "sUserLastname": {
+                        "$ref": "#/components/schemas/Field-sUserLastname"
+                    },
+                    "sUserFirstname": {
+                        "$ref": "#/components/schemas/Field-sUserFirstname"
+                    },
                     "eEzsignbulksendsignermappingRole": {
                         "$ref": "#/components/schemas/Field-eEzsignbulksendsignermappingRole"
                     },
@@ -73888,6 +73897,12 @@
                     },
                     "fkiEzsignfoldersignerassociationIDDeclinedtosign": {
                         "$ref": "#/components/schemas/Field-pkiEzsignfoldersignerassociationID"
+                    },
+                    "fkiEzsigntemplateID": {
+                        "$ref": "#/components/schemas/Field-pkiEzsigntemplateID"
+                    },
+                    "sEzsigntemplateDescription": {
+                        "$ref": "#/components/schemas/Field-sEzsigntemplateDescription"
                     },
                     "dtEzsigndocumentDuedate": {
                         "$ref": "#/components/schemas/Field-dtEzsigndocumentDuedate"
